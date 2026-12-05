@@ -1,2 +1,2 @@
 Shell permissions
-whoami
+groups
