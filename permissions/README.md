@@ -1,2 +1,2 @@
 Shell permissions
-groups
+chown betty hello
